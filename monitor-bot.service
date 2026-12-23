@@ -1,0 +1,13 @@
+[Unit]
+Description=Telegram Bot /status Listener (ubuntu-apps)
+After=network-online.target docker.service
+
+[Service]
+Type=simple
+User=ubuntu
+ExecStart=/usr/bin/python3 /home/ubuntu/bot_status.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,6 @@
+.env
+.monitor.env
+*.env
+__pycache__/
+*.pyc
+*.log
